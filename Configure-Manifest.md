@@ -1,4 +1,4 @@
-####Copy this lines into your AndroidManifest.xml
+#### Copy this lines into your AndroidManifest.xml
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
